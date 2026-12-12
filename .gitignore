@@ -1,0 +1,10 @@
+# materiał mentorski – nie udostępniamy dalej
+01_Zadanie/Hackathon_EMC_03_Materialy_referencyjne.pdf
+
+# pliki tymczasowe
+~$*
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
